@@ -1,0 +1,232 @@
+.pagamentos_content{
+    background-color: #180c1b;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.hero_pagamento{
+    background-image: linear-gradient(
+        rgba(31, 17, 34, 0.6) 0%, 
+        rgba(31, 17, 34, 0.9) 100%
+    ), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDe5KzUkAgGZUpobHQh2qyLbzQTW6z3_jFZqW3T8v-tmjITKUrFuvgLUYEBxduq2Sv-AtOmIMgY2--yzzG4QH5ERd0Chre-i_eMUXWYsfdkCMiN7KXGUk2OAZtLzKM951xebm8ON1aTi-HTeb6eH5Hw45v23jtuS8o7W3D3BML-_l_tcZqlv5kt_HFUDgxZniNvoHogZtG0tSqITRP8VKTVdhVJCSPtXGEKuCnqWFai8kIrQ9Fl0V9fcT7MX_FmVmPAAVMOt5uEujP1");
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.titulo_pagamento{
+    text-align: center;
+    color: white;
+    max-width: 720px;
+    padding: 2rem 1rem;
+}
+
+.titulo_pagamento h1{
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+
+.titulo_pagamento p{
+    font-size: 1.125rem;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.cards_container{
+    max-width: 1100px;
+    margin: -80px auto 0;
+    padding: 0 1rem;
+
+    display: flex;
+    gap: 2rem;
+    justify-content: space-between;
+    align-items: stretch;
+}
+
+.card_pagamento{
+    flex: 1;
+    background-color: #3e1548;
+    padding: 24px;
+    border-radius: 12px;
+    border: 1px solid #555;
+    position: relative;
+    color: white;
+    margin-top: 15%;
+    display: flex;
+    flex-direction: column;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card_pagamento:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.card_pagamento.popular{
+    border: 2px solid #c813ec;
+    background-color: #4a1a5a;
+}
+
+.badge{
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #c813ec;
+    color: white;
+    padding: 6px 18px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.valor{
+    font-size: 1.6rem;
+    font-weight: 900;
+    color: #c813ec;
+    margin: 10px 0;
+}
+
+.card_pagamento p{
+    color: #ccc;
+    line-height: 1.5;
+}
+
+.card_pagamento p span{
+    color: #aaa;
+    font-size: 0.875rem;
+}
+
+.btn_assinar{
+    margin-top: auto;
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+
+    background-color: #7d3490;
+    color: white;
+    font-weight: 600;
+
+    transition: background-color 0.3s ease;
+}
+
+.btn_assinar:hover{
+    background-color: #9b4ba6;
+}
+
+.sobre{
+    margin-top: 1rem;
+}
+
+.sobre ul{
+    list-style: none;
+    padding: 0;
+}
+
+.sobre li{
+    color: #bdbdbd;
+    margin-top: 10px;
+    font-size: 0.875rem;
+}
+
+.sobre span{
+    color: #c813ec;
+}
+
+.sobre_recursos{
+    margin: 4rem auto 0;
+    max-width: 1100px;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+.sobre_recursos h2{
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.sobre_recursos_container{
+    overflow-x: auto;
+}
+
+.sobre_recursos table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #3e1548;
+    border-radius: 12px;
+    border: 1px solid #555;
+    overflow: hidden;
+}
+
+.sobre_recursos th,
+.sobre_recursos td{
+    padding: 1rem;
+    color: white;
+    border-bottom: 1px solid #555;
+}
+
+.sobre_recursos th{
+    background-color: #4a1a5a;
+    font-weight: bold;
+}
+
+.sobre_recursos td:first-child{
+    text-align: left;
+    font-weight: bold;
+}
+
+.faq_section{
+    padding: 4rem 0 5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.faq_container{
+    max-width: 1100px;
+    width: 100%;
+    padding: 0 1rem;
+}
+
+.faq_container h2{
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.faq_items{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.faq_item{
+    background-color: #3e1548;
+    border: 1px solid #555;
+    border-radius: 12px;
+    padding: 1.25rem;
+}
+
+.faq_item h3{
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.faq_item p{
+    color: #ccc;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+@media (max-width: 768px){
+    .cards_container{
+        flex-direction: column;
+        margin-top: 1rem;
+    }
+}
